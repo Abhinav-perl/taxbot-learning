@@ -1,9 +1,22 @@
-EXTRACT_PERSON_PROMPT = """
-Extract the following person's details.
+def build_person_prompt(document: str):
+    return f"""
+Extract the person's information.
 
-Text:
+Return ONLY structured data.
 
-Rahul Sharma works at Google.
-His email is rahul@gmail.com.
-His phone number is 9876543210.
+Document:
+
+{document}
+"""
+
+
+def build_invoice_prompt(document: str):
+    return f"""
+Extract the invoice information.
+
+Return ONLY structured data.
+
+Document:
+
+{document}
 """

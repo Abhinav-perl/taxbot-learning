@@ -1,0 +1,11 @@
+ABC Technologies Pvt Ltd
+
+Invoice Number : INV-2026-1001
+
+Invoice Date : 04 July 2026
+
+Customer Name : Rahul Sharma
+
+GSTIN : 22ABCDE1234F1Z5
+
+Total Amount : ₹48,500.75
